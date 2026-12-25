@@ -1,0 +1,16 @@
+#begin-exclude-all
+*
+
+#begin-include-hidden-files-on-first-level
+!/.editorconfig
+!/.gitattributes
+!/.gitignore
+!/.gitmodules
+
+#begin-include-visible-files-on-first-level
+!/*.nu
+!/justfile
+!/readme.md
+
+#end-exclude-hidden-directories-on-every-level
+.idea/
